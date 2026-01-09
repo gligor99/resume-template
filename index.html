@@ -333,104 +333,119 @@
       async function loadResumeData() {
         try {
           const data = {
-            personal: {
-              name: "Your Name",
-              jobTitle: "Your Job Title",
-              email: "your.email@example.com",
-              phone: "+1234567890",
-              location: "Your City, Country",
-              avatar: "assets/images/profile.jpg",
-              cvFile: "assets/resume/your-resume.pdf",
-              cvFileName: "your-resume.pdf",
-            },
-            social: {
-              linkedin: "https://www.linkedin.com/in/yourprofile",
-              github: "https://github.com/yourusername",
-            },
-            meta: {
-              website: "https://yourwebsite.com",
-              description:
-                "Your professional summary and expertise. Customize this description to highlight your skills and experience.",
-              keywords: "Your Name, Job Title, Skills, Resume, CV",
-            },
-            summary: [
-              "Write a brief professional summary highlighting your expertise, experience, and what makes you unique. This should be 2-3 sentences that capture your professional identity.",
-              "Add more details about your specialization, key technologies you work with, and your approach to problem-solving. This paragraph should expand on your technical skills and methodologies.",
-              "Conclude with your working style, collaboration approach, or key achievements. This final paragraph should give readers insight into how you work and what value you bring to teams and projects.",
-            ],
-            experience: [
-              {
-                title: "Your Job Title",
-                company: "Company Name",
-                companyUrl: "https://company-website.com",
-                period: "MM/YYYY – Present",
-                location: "Location (Remote/On-site)",
-                responsibilities: [
-                  "Describe your key responsibility or achievement in this role.",
-                  "Highlight another important contribution or project you worked on.",
-                  "Mention technologies, methodologies, or skills you used.",
-                  "Add any notable results, metrics, or impact you achieved.",
-                ],
-              },
-            ],
-            projects: [
-              {
-                name: "Project Name 1",
-                type: "Web Application",
-                role: "Full Stack Developer",
-                technologies: "React, Node.js, PostgreSQL",
-                description:
-                  "Describe your project, your role, key features you built, and technologies you used. Highlight any challenges you overcame or results you achieved.",
-              },
-              {
-                name: "Project Name 2",
-                type: "Mobile App",
-                role: "Frontend Developer",
-                technologies: "React Native, TypeScript",
-                description:
-                  "Another project description. You can add as many projects as you want by adding more objects to this array.",
-              },
-              {
-                name: "Project Name 3",
-                type: "Open Source",
-                role: "Contributor",
-                technologies: "Python, Docker, Kubernetes",
-                description:
-                  "Third project example showing that you can extend the projects array with multiple entries.",
-              },
-            ],
-            skills: [
-              "Skill 1",
-              "Skill 2",
-              "Skill 3",
-              "Skill 4",
-              "Skill 5",
-              "Skill 6",
-            ],
-            education: [
-              {
-                degree: "Degree Name",
-                institution: "University Name",
-                institutionUrl: "https://university-website.com",
-                period: "MM/YYYY – MM/YYYY",
-                location: "City, Country",
-              },
-            ],
-            certificates: [
-              {
-                name: "Certificate Name 1",
-                url: "https://certificate-link.com",
-              },
-              {
-                name: "Certificate Name 2",
-                url: "https://certificate-link.com",
-              },
-              {
-                name: "Certificate Name 3",
-                url: "https://certificate-link.com",
-              },
-            ],
-          };
+  "personal": {
+    "name": "Your Name",
+    "jobTitle": "Your Job Title",
+    "email": "your.email@example.com",
+    "phone": "+1234567890",
+    "location": "Your City, Country",
+    "avatar": "assets/images/profile.jpg",
+    "cvFile": "assets/resume/your-resume.pdf",
+    "cvFileName": "your-resume.pdf"
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/yourprofile",
+    "github": "https://github.com/yourusername",
+    "twitter": "https://twitter.com/yourusername",
+    "dribbble": "https://dribbble.com/yourusername"
+  },
+  "meta": {
+    "website": "https://yourwebsite.com",
+    "description": "Your professional summary and expertise. Customize this description to highlight your skills and experience.",
+    "keywords": "Your Name, Job Title, Skills, Resume, CV"
+  },
+  "summary": [
+    "Write a brief professional summary highlighting your expertise, experience, and what makes you unique. This should be 2-3 sentences that capture your professional identity.",
+    "Add more details about your specialization, key technologies you work with, and your approach to problem-solving. This paragraph should expand on your technical skills and methodologies.",
+    "Conclude with your working style, collaboration approach, or key achievements. This final paragraph should give readers insight into how you work and what value you bring to teams and projects."
+  ],
+  "experience": [
+    {
+      "title": "Your Job Title",
+      "company": "Company Name",
+      "companyUrl": "https://company-website.com",
+      "period": "MM/YYYY – Present",
+      "location": "Location (Remote/On-site)",
+      "responsibilities": [
+        "Describe your key responsibility or achievement in this role.",
+        "Highlight another important contribution or project you worked on.",
+        "Mention technologies, methodologies, or skills you used.",
+        "Add any notable results, metrics, or impact you achieved."
+      ]
+    },
+    {
+      "title": "Your Job Title",
+      "company": "Company Name",
+      "companyUrl": "https://company-website.com",
+      "period": "MM/YYYY – Present",
+      "location": "Location (Remote/On-site)",
+      "responsibilities": [
+        "Describe your key responsibility or achievement in this role.",
+        "Highlight another important contribution or project you worked on.",
+        "Mention technologies, methodologies, or skills you used.",
+        "Add any notable results, metrics, or impact you achieved."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Name 1",
+      "type": "Web Application",
+      "role": "Full Stack Developer",
+      "technologies": "React, Node.js, PostgreSQL",
+      "description": "Describe your project, your role, key features you built, and technologies you used. Highlight any challenges you overcame or results you achieved."
+    },
+    {
+      "name": "Project Name 2",
+      "type": "Mobile App",
+      "role": "Frontend Developer",
+      "technologies": "React Native, TypeScript",
+      "description": "Another project description. You can add as many projects as you want by adding more objects to this array."
+    },
+    {
+      "name": "Project Name 3",
+      "type": "Open Source",
+      "role": "Contributor",
+      "technologies": "Python, Docker, Kubernetes",
+      "description": "Third project example showing that you can extend the projects array with multiple entries."
+    }
+  ],
+  "skills": [
+    "Skill 1",
+    "Skill 2",
+    "Skill 3",
+    "Skill 4",
+    "Skill 5",
+    "Skill 6",
+    "Skill 7",
+    "Skill 8",
+    "Skill 9",
+    "Skill 10"
+  ],
+  "education": [
+    {
+      "degree": "Degree Name",
+      "institution": "University Name",
+      "institutionUrl": "https://university-website.com",
+      "period": "MM/YYYY – MM/YYYY",
+      "location": "City, Country"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate Name 1",
+      "url": "https://certificate-link.com"
+    },
+    {
+      "name": "Certificate Name 2",
+      "url": "https://certificate-link.com"
+    },
+    {
+      "name": "Certificate Name 3",
+      "url": "https://certificate-link.com"
+    }
+  ]
+};
 
           updateMetaTags(data);
           renderPersonalInfo(data);
@@ -491,7 +506,10 @@
         document
           .getElementById("og-last-name")
           .setAttribute("content", lastName);
-        const username = data.social.github.split("/").pop() || "yourusername";
+        const githubUrl = data.social.github || "";
+        const username = githubUrl
+          ? githubUrl.split("/").pop()
+          : "yourusername";
         document
           .getElementById("og-username")
           .setAttribute("content", username);
@@ -548,26 +566,24 @@
             >
           </div>
           <div class="text-gray-600">${personal.location}</div>
-          <div>
-            <a
-              href="${social.linkedin}"
-              target="_blank"
-              rel="noopener"
-              class="text-gray-700 hover:text-gray-900 no-underline hover:underline transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded px-1"
-              >${social.linkedin
+          ${Object.entries(social)
+            .map(([key, url]) => {
+              const displayName = url
                 .replace("https://www.", "")
-                .replace("https://", "")}</a
-            >
-          </div>
+                .replace("https://", "")
+                .replace("http://", "");
+              return `
           <div>
             <a
-              href="${social.github}"
+              href="${url}"
               target="_blank"
               rel="noopener"
               class="text-gray-700 hover:text-gray-900 no-underline hover:underline transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded px-1"
-              >${social.github.replace("https://", "")}</a
+              >${displayName}</a
             >
-          </div>
+          </div>`;
+            })
+            .join("")}
         `;
 
         const cvLink = document.getElementById("cv-download-link");
@@ -724,7 +740,7 @@
             addressLocality: city,
             addressCountry: country,
           },
-          sameAs: [data.social.linkedin, data.social.github],
+          sameAs: Object.values(data.social),
           knowsAbout: data.skills,
           alumniOf: data.education.map((edu) => ({
             "@type": "EducationalOrganization",
