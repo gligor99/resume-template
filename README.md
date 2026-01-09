@@ -2,6 +2,10 @@
 
 A beautiful, modern, and fully responsive resume/CV template built with HTML and Tailwind CSS. Perfect for developers, designers, and professionals who want a clean, professional online resume.
 
+## 📸 Preview
+
+![Resume Template Preview](preview.png)
+
 > **Note:** This is a template. Replace all placeholder content (marked with "Your Name", "Your Job Title", etc.) with your own information.
 
 ## ✨ Features
@@ -36,14 +40,17 @@ A beautiful, modern, and fully responsive resume/CV template built with HTML and
      - Education
      - Certificates
    - After editing `data.json`, run one of these commands to update `index.html`:
+
      ```bash
      # Using Python (recommended)
      python3 update.py
-     
+
      # Or using Node.js
      node update.js
      ```
+
      This updates `index.html` with your changes.
+
    - Add your profile photo to `assets/images/profile.jpg` (recommended size: 400x400px)
    - Add your PDF resume to `assets/resume/your-resume.pdf` (optional)
 
@@ -73,6 +80,7 @@ resume-template/
 ├── index.html                    # Main HTML file (updated by update script)
 ├── update.py                     # Python script to update HTML from JSON
 ├── update.js                     # Node.js script to update HTML from JSON
+├── preview.png                   # Preview image of the template
 └── README.md                     # This file
 ```
 
@@ -90,6 +98,7 @@ This template is fully data-driven through `data.json`. Simply edit the JSON fil
 After editing `data.json`, run `python3 update.py` or `node update.js` to update the HTML. The JSON data is embedded directly in the HTML, so the resume works when opened directly from the file system (no server needed).
 
 **Choose your preferred tool:**
+
 - **Python**: `python3 update.py` (works if you have Python 3 installed)
 - **Node.js**: `node update.js` (works if you have Node.js installed)
 
@@ -142,15 +151,17 @@ This template includes two update scripts that do the same thing - embed `data.j
 - **`update.js`** - Node.js script (no dependencies required)
 
 **Usage:**
+
 ```bash
 # Using Python
 python3 update.py
 
-# Or using Node.js  
+# Or using Node.js
 node update.js
 ```
 
 Both scripts will:
+
 1. Read `data.json`
 2. Embed the data into `index.html` as a JavaScript object
 3. Update the HTML file
